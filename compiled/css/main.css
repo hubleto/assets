@@ -893,9 +893,6 @@
   .min-w-12 {
     min-width: calc(var(--spacing) * 12);
   }
-  .min-w-16 {
-    min-width: calc(var(--spacing) * 16);
-  }
   .min-w-20 {
     min-width: calc(var(--spacing) * 20);
   }
@@ -2224,9 +2221,6 @@
     }
     .hover\:text-primary:hover {
       color: var(--color-primary);
-    }
-    .hover\:text-primary\!:hover {
-      color: var(--color-primary) !important;
     }
     .hover\:text-red-800:hover {
       color: var(--color-red-800);
@@ -5923,7 +5917,7 @@ div[class^="fc-forma-"] {
   .modal > .modal-inner > .modal-header {
     display: flex;
     width: 100%;
-    align-items: baseline;
+    align-items: flex-start;
     justify-content: space-between;
     --tw-gradient-position: to bottom in oklab;
     background-image: linear-gradient(var(--tw-gradient-stops));

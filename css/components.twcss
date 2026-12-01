@@ -420,7 +420,7 @@
   .modal.inside-parent > .modal-inner { @apply border border-primary shadow; width: calc(100% - 2em); margin: 1em; background: white; }
 
   .modal > .modal-inner { @apply flex flex-col w-full h-full; }
-  .modal > .modal-inner > .modal-header { @apply flex items-baseline text-primary bg-gradient-to-b from-primary/5 to-white dark:to-black dark:text-white dark:bg-slate-900 dark:border-slate-800 w-full justify-between p-2; }
+  .modal > .modal-inner > .modal-header { @apply flex items-start text-primary bg-gradient-to-b from-primary/5 to-white dark:to-black dark:text-white dark:bg-slate-900 dark:border-slate-800 w-full justify-between p-2; }
   .modal > .modal-inner > .modal-header:not(.active) { @apply bg-gray-100 text-gray-500; }
   /* .modal > .modal-inner > .modal-header:not(.active) * { @apply !text-gray-500; } */
   .modal > .modal-inner > .modal-header > .modal-header-left { @apply flex gap-1; }
