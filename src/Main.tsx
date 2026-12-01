@@ -272,10 +272,21 @@ try {
       currencyIsoCode = currencyIsoCode ?? (this.locale.currencyIsoCode ?? 'EUR');
       localeIsoCode = localeIsoCode ?? (this.locale.isoCode ?? 'en-EN');
 
-      return new Intl.NumberFormat(
-        localeIsoCode,
-        { style: "currency", currency: currencyIsoCode }
-      ).format(value);
+      let formatted = '';
+      
+      try {
+        formatted = new Intl.NumberFormat(
+          localeIsoCode,
+          { style: "currency", currency: currencyIsoCode }
+        ).format(value);
+      } catch (ex) {
+        formatted = new Intl.NumberFormat(
+          localeIsoCode,
+          { style: "currency", currency: 'EUR' }
+        ).format(value);
+      }
+
+      return formatted;
     }
 
   }

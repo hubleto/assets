@@ -79,10 +79,11 @@
               @apply relative overflow-auto scrollbar-none max-w-[38vw] max-h-24 px-1;
               &.column-lookup { @apply text-primary dark:text-white; }
               &.column-int { @apply text-right font-semibold; }
-              &.column-float { @apply text-right font-semibold; }
+              &.column-float { @apply text-right text-nowrap; }
               &.column-date { @apply text-right; }
               &.column-datetime { @apply text-right; }
               &.column-boolean { @apply text-center; }
+              &.column-decimal { @apply text-right text-nowrap; }
               & .cell-buttons { @apply hidden absolute; right: 0; top: 0; }
               &:hover .cell-buttons { @apply flex gap-2; }
             }
@@ -107,8 +108,8 @@
 
     .input-required { @apply text-lg text-red-600; }
 
-    .input-label { @apply block text-sm text-gray-400 flex gap-2; }
-    .input-body { @apply flex items-center flex-[2]; overflow-wrap: anywhere; }
+    .input-label { @apply text-sm text-gray-400 flex gap-2; }
+    .input-body { @apply flex gap-2 items-center flex-[2]; overflow-wrap: anywhere; }
     .input-info { @apply text-sm text-gray-500 pr-1; }
     .input-hint { @apply text-sm text-primary pr-1; }
 
@@ -204,7 +205,7 @@
 
   .btn { @apply relative rounded inline-flex text-left p-0 m-0 min-h-8 items-center bg-primary text-white cursor-pointer border-slate-200 hover:bg-secondary hover:text-white hover:no-underline; box-sizing: border-box; }
   .btn.btn-small { @apply h-auto; }
-  .btn .icon { @apply h-full flex items-center px-2 py-1 justify-center border-slate-200 flex flex-col; }
+  .btn .icon { @apply h-full items-center px-2 py-1 justify-center border-slate-200 flex flex-col; }
   .btn .text { @apply h-full flex items-center px-2 py-1 break-words text-nowrap; overflow: hidden; }
   .btn .shortcut { @apply flex-1 text-gray-400 pt-1; font-size: 0.5em; overflow: hidden; }
   .btn .hover { @apply hidden absolute text-nowrap text-gray-800 top-10 left-2 p-2 border border-gray-200 bg-gray-50 shadow-lg rounded-lg; z-index: 999999; }
@@ -419,7 +420,7 @@
   .modal.inside-parent > .modal-inner { @apply border border-primary shadow; width: calc(100% - 2em); margin: 1em; background: white; }
 
   .modal > .modal-inner { @apply flex flex-col w-full h-full; }
-  .modal > .modal-inner > .modal-header { @apply flex items-center text-primary bg-gradient-to-b from-primary/5 to-white dark:to-black dark:text-white dark:bg-slate-900 dark:border-slate-800 items-baseline w-full justify-between p-2; }
+  .modal > .modal-inner > .modal-header { @apply flex items-baseline text-primary bg-gradient-to-b from-primary/5 to-white dark:to-black dark:text-white dark:bg-slate-900 dark:border-slate-800 w-full justify-between p-2; }
   .modal > .modal-inner > .modal-header:not(.active) { @apply bg-gray-100 text-gray-500; }
   /* .modal > .modal-inner > .modal-header:not(.active) * { @apply !text-gray-500; } */
   .modal > .modal-inner > .modal-header > .modal-header-left { @apply flex gap-1; }
