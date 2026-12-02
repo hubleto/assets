@@ -23,6 +23,7 @@ let entries = {
   'community/Desktop': communityAppsFolder + '/Desktop/Loader',
   'community/Developer': communityAppsFolder + '/Developer/Loader',
   'community/Documents': communityAppsFolder + '/Documents/Loader',
+  'community/Drive': communityAppsFolder + '/Drive/Loader',
   'community/EmailMarketing': communityAppsFolder + '/EmailMarketing/Loader',
   'community/HrAttendance': communityAppsFolder + '/HrAttendance/Loader',
   'community/HrEmployees': communityAppsFolder + '/HrEmployees/Loader',
