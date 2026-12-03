@@ -656,6 +656,9 @@
   .h-\[50px\] {
     height: 50px;
   }
+  .h-auto\! {
+    height: auto !important;
+  }
   .h-full {
     height: 100%;
   }
@@ -794,6 +797,9 @@
   .w-72 {
     width: calc(var(--spacing) * 72);
   }
+  .w-96 {
+    width: calc(var(--spacing) * 96);
+  }
   .w-\[50px\] {
     width: 50px;
   }
@@ -811,6 +817,9 @@
   }
   .w-auto {
     width: auto;
+  }
+  .w-auto\! {
+    width: auto !important;
   }
   .w-fit {
     width: fit-content;
@@ -835,9 +844,6 @@
   }
   .max-w-32 {
     max-width: calc(var(--spacing) * 32);
-  }
-  .max-w-40 {
-    max-width: calc(var(--spacing) * 40);
   }
   .max-w-48 {
     max-width: calc(var(--spacing) * 48);
@@ -1618,6 +1624,9 @@
   .p-12 {
     padding: calc(var(--spacing) * 12);
   }
+  .p-16 {
+    padding: calc(var(--spacing) * 16);
+  }
   .px-0\.5 {
     padding-inline: calc(var(--spacing) * 0.5);
   }
@@ -2369,9 +2378,6 @@
     }
     .md\:h-\[14\.8rem\] {
       height: 14.8rem;
-    }
-    .md\:h-\[calc\(100vh-theme\(space\.8\)\)\] {
-      height: calc(100vh - 2rem);
     }
     .md\:h-screen {
       height: 100vh;
@@ -5829,6 +5835,8 @@ div[class^="fc-forma-"] {
     position: fixed;
     z-index: 50;
     margin-inline: auto;
+    height: auto !important;
+    width: auto !important;
     border-radius: 0.25rem;
     border-style: var(--tw-border-style);
     border-width: 1px;
@@ -5837,9 +5845,6 @@ div[class^="fc-forma-"] {
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
     @media (width >= 48rem) {
       margin-block: calc(var(--spacing) * 4);
-    }
-    @media (width >= 48rem) {
-      height: calc(100vh - 2rem);
     }
     @media (width >= 48rem) {
       width: calc(2 / 3 * 100%);
@@ -5962,6 +5967,7 @@ div[class^="fc-forma-"] {
     padding-inline: calc(var(--spacing) * 4);
     font-size: var(--text-sm);
     line-height: var(--tw-leading, var(--text-sm--line-height));
+    color: var(--color-primary);
     @media (width >= 48rem) {
       font-size: var(--text-xl);
       line-height: var(--tw-leading, var(--text-xl--line-height));
