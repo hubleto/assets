@@ -40,6 +40,8 @@
     &.no-parent-form .table-header { @apply m-0 p-2 bg-gradient-to-b from-primary/5 to-white dark:to-black; }
 
     .table-sidebar-filter { @apply hidden md:block bg-white dark:bg-gray-950; }
+    .table-sidebar-filter-inner { @apply flex flex-col gap-2 text-nowrap; }
+    .table-sidebar-filter-group { @apply bg-primary/10 p-1 text-sm dark:text-white dark:bg-slate-800; }
 
     .table-wrapper { @apply flex gap-2 flex-col md:flex-row max-w-[98vw]; }
     .table-body { @apply overflow-x-auto; }

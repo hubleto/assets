@@ -1828,6 +1828,9 @@
   .text-nowrap {
     text-wrap: nowrap;
   }
+  .text-wrap {
+    text-wrap: wrap;
+  }
   .break-words {
     overflow-wrap: break-word;
   }
@@ -3683,6 +3686,27 @@ div[class^="fc-forma-"] {
       }
       &:where(.dark, .dark *) {
         background-color: var(--color-gray-950);
+      }
+    }
+    .table-sidebar-filter-inner {
+      display: flex;
+      flex-direction: column;
+      gap: calc(var(--spacing) * 2);
+      text-wrap: nowrap;
+    }
+    .table-sidebar-filter-group {
+      background-color: color-mix(in srgb, #4780bf 10%, transparent);
+      @supports (color: color-mix(in lab, red, red)) {
+        background-color: color-mix(in oklab, var(--color-primary) 10%, transparent);
+      }
+      padding: var(--spacing);
+      font-size: var(--text-sm);
+      line-height: var(--tw-leading, var(--text-sm--line-height));
+      &:where(.dark, .dark *) {
+        background-color: var(--color-slate-800);
+      }
+      &:where(.dark, .dark *) {
+        color: var(--color-white);
       }
     }
     .table-wrapper {
