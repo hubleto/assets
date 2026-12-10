@@ -13,6 +13,7 @@ let entries = {
   'community/AiAssistent': communityAppsFolder + '/AiAssistent/Loader',
   'community/Api': communityAppsFolder + '/Api/Loader',
   'community/AuditLogs': communityAppsFolder + '/AuditLogs/Loader',
+  'community/Automat': communityAppsFolder + '/Automat/Loader',
   'community/Calendar': communityAppsFolder + '/Calendar/Loader',
   'community/CalendarSync': communityAppsFolder + '/CalendarSync/Loader',
   'community/Cashdesk': communityAppsFolder + '/Cashdesk/Loader',
