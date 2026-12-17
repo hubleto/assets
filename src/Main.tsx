@@ -17,8 +17,7 @@ import Modal from "@hubleto/react-ui/components/fc/Modal";
 import Table from "@hubleto/react-ui/components/fc/Table";
 import Form from "@hubleto/react-ui/components/fc/Form";
 import Spinner from "@hubleto/react-ui/components/fc/Spinner";
-import Tree from "@hubleto/react-ui/components/cc/Tree";
-import ErpSearch from "@hubleto/react-ui/components/cc/ErpSearch";
+import ErpSearch from "@hubleto/react-ui/components/fc/ErpSearch";
 
 // inputs
 import InputVarchar from "@hubleto/react-ui/components/fc/Inputs/Varchar";
@@ -32,7 +31,7 @@ import InputHyperlink from "@hubleto/react-ui/components/fc/Inputs/Hyperlink";
 import InputUserSelect from "@hubleto/react-ui/components/fc/Inputs/UserSelect";
 import InputSharedWith from "@hubleto/react-ui/components/fc/Inputs/SharedWith";
 import InputMultipleUsers from "@hubleto/react-ui/components/fc/Inputs/MultipleUsers";
-import InputWysiwyg from "@hubleto/react-ui/components/cc/Inputs/Wysiwyg";
+import InputWysiwyg from "@hubleto/react-ui/components/fc/Inputs/Wysiwyg";
 import InputTextareaWithHtmlPreview from "@hubleto/react-ui/components/fc/Inputs/TextareaWithHtmlPreview";
 import InputJsonKeyValue from "@hubleto/react-ui/components/fc/Inputs/JsonKeyValue";
 import InputTextareaMarkdown from "@hubleto/react-ui/components/fc/Inputs/TextareaMarkdown";
@@ -86,7 +85,6 @@ try {
       this.registerReactComponent('Form', Form);
       this.registerReactComponent('Table', Table);
       this.registerReactComponent('Spinner', Spinner);
-      this.registerReactComponent('Tree', Tree);
     }
 
     init() {
