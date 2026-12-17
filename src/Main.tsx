@@ -34,8 +34,7 @@ import InputSharedWith from "@hubleto/react-ui/components/fc/Inputs/SharedWith";
 import InputMultipleUsers from "@hubleto/react-ui/components/fc/Inputs/MultipleUsers";
 import InputWysiwyg from "@hubleto/react-ui/components/cc/Inputs/Wysiwyg";
 import InputTextareaWithHtmlPreview from "@hubleto/react-ui/components/fc/Inputs/TextareaWithHtmlPreview";
-import InputJson from "@hubleto/react-ui/components/cc/Inputs/Json";
-import InputJsonKeyValue from "@hubleto/react-ui/components/cc/Inputs/JsonKeyValue";
+import InputJsonKeyValue from "@hubleto/react-ui/components/fc/Inputs/JsonKeyValue";
 import InputTextareaMarkdown from "@hubleto/react-ui/components/fc/Inputs/TextareaMarkdown";
 
 
@@ -79,7 +78,6 @@ try {
       this.registerReactComponent('InputMultipleUsers', InputMultipleUsers);
       this.registerReactComponent('InputWysiwyg', InputWysiwyg);
       this.registerReactComponent('InputTextareaWithHtmlPreview', InputTextareaWithHtmlPreview);
-      this.registerReactComponent('InputJson', InputJson);
       this.registerReactComponent('InputJsonKeyValue', InputJsonKeyValue);
       this.registerReactComponent('InputTextareaMarkdown', InputTextareaMarkdown);
 
