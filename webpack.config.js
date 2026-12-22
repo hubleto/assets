@@ -79,11 +79,13 @@ module.exports = (env, arg) => {
     },
     resolve: {
       modules: [
+        'node_modules', // nearest node_modules first, so nested dependency versions win over hoisted ones
         path.resolve(__dirname, './node_modules'),
         path.resolve(__dirname, '../react-ui/node_modules'),
       ],
       extensions: ['.js', '.jsx', '.ts', '.tsx', '.scss', '.css'],
       alias: {
+        'jquery': path.resolve(__dirname, './node_modules/jquery'), // single jQuery instance for assets, react-ui and apps
         '@hubleto/react-ui/core': path.resolve(__dirname, '../react-ui/core'),
         '@hubleto/react-ui/ext': path.resolve(__dirname, '../react-ui/ext'),
         // '@hubleto/framework': path.resolve(__dirname, '../framework'),
