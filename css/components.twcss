@@ -214,6 +214,9 @@
   .btn:hover .hover { @apply block; }
   .btn:disabled { @apply opacity-50 cursor-not-allowed pointer-events-none; }
 
+  .btn .notification-badge { @apply text-xs rounded ml-auto mr-1 px-0.5 bg-gray-100; }
+  .btn .notification-badge.loaded { @apply text-red-800 bg-red-200; }
+
   .btn.btn-no-border { @apply !border-none; }
 
   .btn.btn-extra-small .icon { @apply min-h-0 px-1 py-0.5; font-size: 0.3rem; }

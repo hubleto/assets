@@ -6,7 +6,7 @@
  * or disable the default devtool with "devtool: false".
  * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
  */
-(self["webpackChunk"] = self["webpackChunk"] || []).push([["community/Developer"],{
+(Array.isArray(self["webpackChunk"]) ? self["webpackChunk"] : (self["webpackChunk"] = [])).push([["community/Developer"],{
 
 /***/ "../erp/apps/Developer/Loader.tsx"
 /*!****************************************!*\
@@ -14,7 +14,7 @@
   \****************************************/
 () {
 
-eval("{// How to add any React Component to be usable in Twig templates as '<hblreact-*></hblreact-*>' HTML tag.\n// -> Replace 'MyModel' with the name of your model in the examples below\n\n// 1. import the component\n// import TableMyModel from \"./Components/TableMyModel\"\n\n// 2. Register the React Component into Hubleto framework\n// globalThis.hubleto.registerReactComponent('DeveloperTableMyModel', TableMyModel);\n\n// 3. Use the component in any of your Twig views:\n// <hblreact-developer-table-my-model string:some-property=\"some-value\"></hblreact-developer-table-my-model>\n\n//# sourceURL=webpack:///../erp/apps/Developer/Loader.tsx?\n}");
+eval("{// How to add any React Component to be usable in Twig templates as '\u003chblreact-*>\u003c/hblreact-*>' HTML tag.\n// -> Replace 'MyModel' with the name of your model in the examples below\n\n// 1. import the component\n// import TableMyModel from \"./Components/TableMyModel\"\n\n// 2. Register the React Component into Hubleto framework\n// globalThis.hubleto.registerReactComponent('DeveloperTableMyModel', TableMyModel);\n\n// 3. Use the component in any of your Twig views:\n// \u003chblreact-developer-table-my-model string:some-property=\"some-value\">\u003c/hblreact-developer-table-my-model>\n\n//# sourceURL=webpack:///../erp/apps/Developer/Loader.tsx?\n}");
 
 /***/ }
 
